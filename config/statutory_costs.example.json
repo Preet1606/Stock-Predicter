@@ -1,0 +1,27 @@
+{
+  "version": "template-v0.1",
+  "status": "TEMPLATE_VERIFY_OFFICIAL_RATES",
+  "warning": "Template placeholders set to null/example values. Do NOT use for live claims until verified against current official NSE, SEBI, and broker fee schedules.",
+  "currency": "INR",
+  "intraday_equity": {
+    "brokerage_pct_per_side": null,
+    "brokerage_cap_inr_per_order": null,
+    "stt_pct_sell_side": null,
+    "exchange_txn_charge_pct": null,
+    "sebi_turnover_charge_pct": null,
+    "gst_pct_on_brokerage_and_charges": null,
+    "stamp_duty_pct_buy_side": null,
+    "default_slippage_bps_per_side": null
+  },
+  "delivery_equity": {
+    "brokerage_pct_per_side": null,
+    "brokerage_cap_inr_per_order": null,
+    "stt_pct_buy_side": null,
+    "stt_pct_sell_side": null,
+    "exchange_txn_charge_pct": null,
+    "sebi_turnover_charge_pct": null,
+    "gst_pct_on_brokerage_and_charges": null,
+    "stamp_duty_pct_buy_side": null,
+    "default_slippage_bps_per_side": null
+  }
+}

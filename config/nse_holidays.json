@@ -1,0 +1,6 @@
+{
+  "exchange": "NSE",
+  "status": "TEMPLATE_VERIFY_BEFORE_LIVE",
+  "warning": "Placeholder template only. Always verify holidays and special sessions against the official NSE holiday calendar before running live/delayed scans.",
+  "holidays": []
+}

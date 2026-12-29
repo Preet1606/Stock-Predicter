@@ -1,0 +1,20 @@
+{
+  "exchange": "NSE",
+  "timezone": "Asia/Kolkata",
+  "utc_offset": "+05:30",
+  "currency": "INR",
+  "regular_session": {
+    "open_ist": "09:15",
+    "close_ist": "15:30",
+    "open_utc": "03:45",
+    "close_utc": "10:00"
+  },
+  "intraday_defaults": {
+    "opening_range_minutes": 15,
+    "no_entries_before_ist": "09:30",
+    "no_entries_after_ist": "15:00",
+    "forced_flat_by_ist": "15:15",
+    "completed_candles_only": true
+  },
+  "source_note": "Standard NSE cash equity trading hours (IST). Verify any special Muhurat or revised session timings against official NSE circulars."
+}

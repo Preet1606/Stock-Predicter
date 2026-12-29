@@ -1,0 +1,12 @@
+{
+  "universe_name": "nse_starter",
+  "status": "SAMPLE_STARTER_LIST",
+  "note": "Small starter subset for Phase 1-3 local fixture development. Expand to full Nifty 50 / Nifty 500 via official NSE index constituents before production.",
+  "symbols": [
+    { "symbol": "RELIANCE", "name": "Reliance Industries Limited", "sector": "Energy" },
+    { "symbol": "TCS", "name": "Tata Consultancy Services Limited", "sector": "IT" },
+    { "symbol": "HDFCBANK", "name": "HDFC Bank Limited", "sector": "Financial Services" },
+    { "symbol": "INFY", "name": "Infosys Limited", "sector": "IT" },
+    { "symbol": "ICICIBANK", "name": "ICICI Bank Limited", "sector": "Financial Services" }
+  ]
+}
