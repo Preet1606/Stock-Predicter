@@ -3,25 +3,63 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f7f8fa;
+  --bg: #f6f7f9;
   --surface: #ffffff;
-  --border: #e2e8f0;
+  --surface-subtle: #f1f5f9;
+  --border: #dfe4ec;
   --text: #0f172a;
-  --muted: #475569;
+  --muted: #526074;
   --accent: #0f766e;
+  --accent-soft: #e6f5f3;
+  --bull: #047857;
+  --bull-bg: #ecfdf5;
+  --bear: #b91c1c;
+  --bear-bg: #fef2f2;
+  --warn: #92400e;
+  --warn-bg: #fffbeb;
+  --warn-border: #fcd34d;
 }
 
 .dark {
   --bg: #0b1120;
   --surface: #111827;
-  --border: #1e293b;
+  --surface-subtle: #1e293b;
+  --border: #253046;
   --text: #f1f5f9;
   --muted: #94a3b8;
   --accent: #2dd4bf;
+  --accent-soft: #134e4a33;
+  --bull: #34d399;
+  --bull-bg: #064e3b55;
+  --bear: #f87171;
+  --bear-bg: #7f1d1d55;
+  --warn: #fbbf24;
+  --warn-bg: #78350f44;
+  --warn-border: #b45309;
 }
 
+* {
+  box-sizing: border-box;
+}
+
+html,
 body {
   background-color: var(--bg);
   color: var(--text);
   font-variant-numeric: tabular-nums;
+}
+
+@layer utilities {
+  .desk-card {
+    @apply rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-sm;
+  }
+  .desk-btn {
+    @apply inline-flex items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-sm font-medium text-[var(--text)] transition hover:bg-[var(--surface-subtle)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)];
+  }
+  .desk-btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)];
+  }
+  .desk-input {
+    @apply w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-sm text-[var(--text)] placeholder:text-[var(--muted)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)];
+  }
 }

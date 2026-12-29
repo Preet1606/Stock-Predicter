@@ -5,8 +5,8 @@
 | Phase | Name | Status | Approved By User | Notes |
 | --- | --- | --- | --- | --- |
 | 0 | Study and plan | **Approved** | Yes (2026-12-29) | Reference repo cloned & tested (314/315; 1 clock-dependent test noted). All Phase 0 docs, skills, and workflows created. |
-| 1 | Foundation | **Ready for Review** | Pending | Native Windows no-Docker stack built & verified: pytest 5/5, tsc 0 errors, Vitest 1/1, Next.js build OK. |
-| 2 | Frontend design | Pending | — | Includes Login ID + password page, saved search history, and personal wishlist. |
+| 1 | Foundation | **Approved** | Yes (2026-12-29) | Native Windows no-Docker stack pushed to GitHub (`1c9d1a4`). |
+| 2 | Frontend design | **Ready for Review** | Pending | Separated folders (`apps/web`, `apps/api`, `ai_layer`, `quant_engine`, `workers`), Login ID + password page, saved search history, personal wishlist, all 11 clickable routes, toggleable chart overlays & replay. Verified: pytest 8/8, tsc 0 errors, Vitest 1/1, Next.js build OK (12/12 pages). |
 | 3 | Data layer | Pending | — | Default: `FixtureDataProvider` (no broker API yet). |
 | 4 | Charts and studies | Pending | — | — |
 | 5 | Intraday | Pending | — | — |
